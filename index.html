@@ -267,9 +267,12 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 0 
 .point.hero { grid-template-columns: 1fr; text-align: center; position: relative; background: linear-gradient(160deg, #7a50ff 0%, #6136ee 55%, #4b22c6 100%); border: 0; color: #fff; padding: 22px 18px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 5px 0 #34188f, 0 18px 30px -12px rgba(107, 61, 242, 0.65); }
 .point.hero .num { background: #fff; color: var(--accent); }
 .point.hero .hero-tag { display: inline-block; font-size: 12px; font-weight: 900; color: var(--ink); background: #ffe27a; border-radius: 999px; padding: 3px 10px; margin-bottom: 8px; }
-.point.hero h3 { font-size: clamp(19px, 5.6vw, 23px); font-weight: 900; line-height: 1.35; color: #fff; letter-spacing: -0.03em; }
+.point.hero h3 { font-size: clamp(25px, 7.6vw, 32px); font-weight: 900; line-height: 1.35; color: #fff; letter-spacing: -0.03em; }
 .point.hero h3 em { font-style: normal; color: #ffe27a; }
 .point.hero p { color: #efe9ff; }
+.hero-checks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0; }
+.hero-checks span { display: inline-flex; align-items: center; gap: 5px; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.3); color: #fff; font-size: 14px; font-weight: 900; border-radius: 999px; padding: 6px 12px; }
+.hero-checks svg { color: #ffe27a; }
 
 /* 주요 기능 카드 */
 .feats { display: grid; gap: 14px; }
@@ -463,8 +466,12 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 0 
       <div class="point hero">
         <div>
           <span class="hero-tag">이거바방의 가장 큰 차이</span>
-          <h3>공인중개사만 가입,<br><em>중개보조원 가입 불가</em></h3>
-          <p>다른 광고 플랫폼처럼 아무나 매물을 올리지 않습니다. 공인중개사가 직접 올린 매물만 있어 손님은 믿고 연락하고, 대표님은 미끼 매물 걱정 없이 같은 자격을 가진 분들과만 정직하게 경쟁합니다.</p>
+          <h3><em>공인중개사만</em><br>가입하고 등록한다 !</h3>
+          <div class="hero-checks">
+            <span><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>공인중개사가 직접 가입</span>
+            <span><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>공인중개사가 직접 등록</span>
+          </div>
+          <p>자격을 갖춘 공인중개사가 직접 올린 매물만 있어 손님은 믿고 연락하고, 중개사님은 같은 자격을 가진 분들과 정직하게 경쟁합니다.</p>
         </div>
       </div>
     </div>
